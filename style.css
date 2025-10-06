@@ -1,0 +1,133 @@
+/* Import a clean, modern font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+/* Animated Multicolor Background */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 30px;
+    line-height: 1.6;
+    background: linear-gradient(-45deg,
+        #fffaf0,  /* ivory / soft cream */
+        #fef7e0,  /* light beige */
+        #fff8dc,  /* cornsilk */
+        #f0f8ff,  /* alice blue / very light blue */
+        #e6fff7,  /* very light mint */
+        #fdf5e6,  /* old lace / soft beige */
+        #fff0f5   /* lavender blush / soft pink */
+    );
+    background-size: 400% 400%;
+    animation: gradientBG 20s ease infinite;
+}
+
+/* Gradient animation */
+@keyframes gradientBG {
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+
+.main-heading {
+    text-align: center;
+    color: #0f4c81;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+
+/* Smooth color movement */
+@keyframes rainbowShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+
+/* Make all headings the same size as h2 */
+h1, h2, h3, h4, h5 {
+    font-size: 28px; /* same as h2 */
+    color: #0f4c81;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    text-align: left; /* optional: you can keep center if you want */
+}
+
+/* Paragraphs */
+p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* List items */
+ul li {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+
+/* Student info section box */
+.info-box {
+    background: rgba(255, 255, 255, 0.85);
+    border: 2px solid #0f4c81;
+    border-radius: 15px;
+    padding: 25px;
+    max-width: 700px;
+    margin: 30px auto;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+/* Box style for content sections */
+.info-box {
+    background: rgba(255, 255, 255, 0.85); /* semi-transparent white */
+    border-radius: 12px;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 900px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Keep headings inside box consistent */
+.info-box h2 {
+    margin-top: 0;
+}
+
+button {
+    display: block;           /* Make button a block element */
+    margin: 20px auto;        /* Center horizontally with top/bottom margin */
+    background: linear-gradient(135deg, #9b59b6, #5dade2); /* medium violet → medium blue */
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Hover effect */
+button:hover {
+    background: linear-gradient(135deg, #5dade2, #7fb3d5); /* medium blue → light blue */
+    transform: scale(1.05); 
+    box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+}
+
+
+/* Images */
+img {
+    display: block;
+    margin: 15px auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Paragraphs and list items */
+p, li {
+    font-size: 16px;
+}
+
+/* List styling */
+ul {
+    margin-left: 30px;
+}
